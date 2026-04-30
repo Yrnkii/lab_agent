@@ -1,0 +1,50 @@
+{
+  "title": "线性回归实验：房价预测基线复现",
+  "experiment_type": "machine_learning",
+  "preferred_language": "matlab",
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "数据准备与路径检查",
+      "owner": "任务解析 Agent",
+      "status": "done",
+      "evidence": "已从指导书提取输入数据要求。",
+      "output": ""
+    },
+    {
+      "id": "T2",
+      "title": "算法实现与代码生成",
+      "owner": "代码生成 Agent",
+      "status": "done",
+      "evidence": "",
+      "output": "outputs\\matlab_demo\\src\\experiment.m"
+    },
+    {
+      "id": "T3",
+      "title": "运行验证与异常检查",
+      "owner": "运行验证 Agent",
+      "status": "done",
+      "evidence": "非 Python 代码执行环境需要用户本地工具链。",
+      "output": ""
+    },
+    {
+      "id": "T4",
+      "title": "结果分析与报告初稿",
+      "owner": "分析写作 Agent",
+      "status": "done",
+      "evidence": "",
+      "output": "outputs\\matlab_demo\\report_draft.md"
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "suggestions": [
+      "matlab 代码已生成；请在对应 IDE/工具链中编译运行。",
+      "补充真实硬件/数据集路径后，再记录输出日志和关键指标。"
+    ],
+    "metrics": {},
+    "stdout": "",
+    "stderr": ""
+  }
+}

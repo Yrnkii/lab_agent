@@ -1,0 +1,52 @@
+{
+  "title": "线性回归实验：房价预测基线复现",
+  "experiment_type": "machine_learning",
+  "preferred_language": "python",
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "数据准备与路径检查",
+      "owner": "任务解析 Agent",
+      "status": "done",
+      "evidence": "已从指导书提取输入数据要求。",
+      "output": ""
+    },
+    {
+      "id": "T2",
+      "title": "算法实现与代码生成",
+      "owner": "代码生成 Agent",
+      "status": "done",
+      "evidence": "",
+      "output": "outputs\\demo\\src\\experiment.py"
+    },
+    {
+      "id": "T3",
+      "title": "运行验证与异常检查",
+      "owner": "运行验证 Agent",
+      "status": "done",
+      "evidence": "已执行 Python 实验脚本。",
+      "output": ""
+    },
+    {
+      "id": "T4",
+      "title": "结果分析与报告初稿",
+      "owner": "分析写作 Agent",
+      "status": "done",
+      "evidence": "",
+      "output": "outputs\\demo\\report_draft.md"
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "suggestions": [],
+    "metrics": {
+      "mse": 0.08727272727272752,
+      "mae": 0.2909090909090914,
+      "r2": 0.997409536145066,
+      "rmse": 0.29541957835039895
+    },
+    "stdout": "{\n  \"experiment_title\": \"线性回归实验：房价预测基线复现\",\n  \"model\": \"least_squares_linear_regression\",\n  \"parameters\": {\n    \"slope\": 2.018181818181818,\n    \"intercept\": 0.9000000000000004\n  },\n  \"metrics\": {\n    \"mse\": 0.08727272727272752,\n    \"mae\": 0.2909090909090914,\n    \"r2\": 0.997409536145066,\n    \"rmse\": 0.29541957835039895\n  },\n  \"data_size\": 10\n}\n",
+    "stderr": ""
+  }
+}
